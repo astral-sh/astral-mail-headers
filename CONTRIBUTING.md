@@ -75,13 +75,18 @@ release, run **Apply** in [crates-policies](https://github.com/astral-sh/crates-
 to bootstrap the crate and enable Trusted Publishing for `release.yml` in the
 `release` environment.
 
+Enable the `openai_automations` repository property for OpenAI OIDC through
+[github-policies](https://github.com/astral-sh/github-policies). Restrict the
+`automations` environment to `main`.
+
 The workflows use these environment secrets:
 
-| Environment   | Secret           | Value                                                     |
-| ------------- | ---------------- | --------------------------------------------------------- |
-| `automations` | `STS_API_URL`    | Astral's automation-broker base URL, without `/exchange`. |
-| `automations` | `OPENAI_API_KEY` | An API key for the Codex changelog rewrite.               |
-| `release`     | `STS_API_URL`    | Astral's release-broker base URL, without `/exchange`.    |
+| Environment   | Secret                        | Value                                                     |
+| ------------- | ----------------------------- | --------------------------------------------------------- |
+| `automations` | `STS_API_URL`                 | Astral's automation-broker base URL, without `/exchange`. |
+| `automations` | `OPENAI_IDENTITY_PROVIDER_ID` | OpenAI's GitHub OIDC identity provider ID.                |
+| `automations` | `OPENAI_SERVICE_ACCOUNT_ID`   | OpenAI service account ID for the changelog rewrite.      |
+| `release`     | `STS_API_URL`                 | Astral's release-broker base URL, without `/exchange`.    |
 
 ### Prepare and publish
 
