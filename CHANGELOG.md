@@ -4,20 +4,6 @@
 
 Released on 2026-12-17.
 
-### Other changes
-
-- Pin Codex workflows to the merged output-protection fix ([#64](https://github.com/astral-sh/astral-mail-headers/pull/64))
-- Pin astral-sh/github-actions to 2026.11.16.0 ([#70](https://github.com/astral-sh/astral-mail-headers/pull/70))
-- Record the release group’s Python requirement in uv.lock ([#74](https://github.com/astral-sh/astral-mail-headers/pull/74))
-- Standardize setup-uv usage ([#72](https://github.com/astral-sh/astral-mail-headers/pull/72))
-- Update Codex workflows to protect workflow command output ([#63](https://github.com/astral-sh/astral-mail-headers/pull/63))
-- Update certifi to 2026.10.19 ([#66](https://github.com/astral-sh/astral-mail-headers/pull/66))
-- Update copyright notices ([#71](https://github.com/astral-sh/astral-mail-headers/pull/71))
-- Update uv to 0.13.4 ([#65](https://github.com/astral-sh/astral-mail-headers/pull/65))
-- Update uv to 0.13.5 ([#68](https://github.com/astral-sh/astral-mail-headers/pull/68))
-- Use OpenAI OIDC for release preparation ([#73](https://github.com/astral-sh/astral-mail-headers/pull/73))
-- Use the Astral simple token service action ([#67](https://github.com/astral-sh/astral-mail-headers/pull/67))
-
 ## 0.0.1
 
 Released on 2026-10-06.
